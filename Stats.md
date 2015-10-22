@@ -1,3 +1,3 @@
-Every day stats are collected based on the performance of the previous day. This data is aggregated across chronological periods (week/month/year) and are used by G0C0llab to make estimates for future performance. 
+Every day stats are collected based on the performance of the previous day. This data is aggregated across chronological periods (week/month/year) and are used by GoCollab to make estimates for future performance. 
 
 More information will be available here as the service is solidified...
