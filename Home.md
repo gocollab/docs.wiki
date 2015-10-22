@@ -9,3 +9,5 @@ This is the official documentaltion for GoCollab. Here you'll find descriptions,
 In addition, there's information using the API of the service, in case you want to harvest the data outside the app: 
 
 * [API](./api): dealing with setup, authentication, endpoints and the cli
+
+If things are still unclear or you continue to have any sort of problem with GoCollab don't hesitate to [contact us](/support).
