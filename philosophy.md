@@ -1,4 +1,4 @@
-Lets start with some statements:
+Lets start with a statement:
 
 > Having an impeccable record is unrealistic. 
 
