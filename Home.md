@@ -8,4 +8,4 @@ This is the official documentaltion for GoCollab. Here you'll find descriptions,
 
 In addition, there's information using the API of the service, in case you want to harvest the data outside the app: 
 
-* [API](./api)
+* [API](./api): dealing with setup, authentication, endpoints, cli
