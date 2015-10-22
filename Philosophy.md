@@ -1,4 +1,4 @@
-# Philosophy
+## Philosophy
 
 Lets start with a statement:
 
