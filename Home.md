@@ -1,4 +1,4 @@
-This is the official documentation for GoCollab. Here you'll find descriptions, analysis and detailed guides for using the service. 
+This is the official documentation for [GoCollab](http://gocollab.com). Here you'll find descriptions, analysis and detailed guides for using the service. 
 
 * [Walkthrough](./walkthrough): a description of the main sections of the site
 * [Philosophy](./philosophy): the theory behind the GoCollab process
